@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>shawty</title>
+<style>
+    body {
+        background: linear-gradient(135deg, #ffc0cb, #ff9eb5);
+        font-family: "Courier New", monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 420px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    h2 {
+        color: #ff4d88;
+    }
+    p {
+        color: #444;
+    }
+    a {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 26px;
+        background: #ff4d88;
+        color: white;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    a:hover {
+        opacity: 0.9;
+    }
+    button {
+        margin-top: 20px;
+        background: #ff4d88;
+        color: white;
+        border: none;
+        border-radius: 999px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+    .yes-btn {
+        padding: 24px 56px;
+        font-size: 1.5em;
+    }
+    .no-btn {
+        padding: 4px 8px;
+        font-size: 0.7em;
+        min-width: 40px;
+    }
+    button:hover {
+        transform: scale(1.05);
+    }
+    .image-wrap {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    .floating-img {
+        width: 170px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0) rotate(-1deg);
+        }
+        50% {
+            transform: translateY(-18px) rotate(1deg);
+        }
+    }
+</style>
+</head>
+<body>
+<div class="card">
+    <div class="image-wrap">
+        <img src="https://i.pinimg.com/736x/72/04/de/7204de500c8fa28a5f8ca0b5aa80b97d.jpg" alt="idiot" class="floating-img">
+    </div>
+    <h2>Awwwwwww :(</h2>
+    <p>Pleasssseeee?</p>
+    <button class="yes-btn" onclick="window.location.href='final.html'">Yes</button>
+    <button class="no-btn" onclick="window.location.href='ShAwTYy.html'">No</button>
+</div>
+</body>
+</html>

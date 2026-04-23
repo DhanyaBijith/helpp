@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>to a very unique patrick :)</title>
+
+<style>
+    body {
+        background: #ffc0cb;
+        font-family: "Courier New", monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 420px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+        color: #ff4d88;
+    }
+
+    button {
+        margin-top: 20px;
+        background: #ff4d88;
+        color: white;
+        border: none;
+        border-radius: 999px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+
+    .yes-btn {
+        padding: 24px 56px;
+        font-size: 1.5em;
+    }
+
+    .no-btn {
+        padding: 4px 8px;
+        font-size: 0.7em;
+        min-width: 40px;
+    }
+
+    .answer-btn {
+        padding: 18px 42px;
+        font-size: 1.2em;
+        min-width: 140px;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 20px;
+        color: #444;
+    }
+
+    .extra {
+        margin-top: 10px;
+        font-size: 0.9em;
+        color: #ff4d88;
+    }
+
+    .image-wrap {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .floating-img {
+        width: 170px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0) rotate(-1deg);
+        }
+        50% {
+            transform: translateY(-18px) rotate(1deg);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="image-wrap">
+        <img src="https://i.pinimg.com/736x/85/91/ca/8591ca033a2fd54807568d6b39eac7db.jpg" alt="a picture ig" class="floating-img">
+    </div>
+    <h2>heyyooooo :)</h2>
+    <p>I think you're kinda cute. Do you agree?</p>
+
+    <button class="yes-btn" onclick="showMessage()">Yes</button>
+    <button class="no-btn" onclick="window.location.href='no.html'">No</button>
+
+    <p id="message" class="hidden">
+        I just wanted to leave college with no regrets or however the saying goes 💗💗<br><br>
+        and honestly?<br><br>
+        I'm really glad I did whatever I did (1AM highness)<br><br>
+        (you're still way too cute for your own good)
+    </p>
+
+    <div id="question2" class="hidden">
+        <p>Would you like to hangout sometime fyn shyt?</p>
+        <button class="yes-btn" onclick="window.location.href='final.html'">Yes</button>
+        <button class="no-btn" onclick="window.location.href='shawty.html'">No</button>
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").classList.remove("hidden");
+    setTimeout(() => {
+        document.getElementById("question2").classList.remove("hidden");
+    }, 1500);
+}
+
+function showExtra() {
+    document.getElementById("extra").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
